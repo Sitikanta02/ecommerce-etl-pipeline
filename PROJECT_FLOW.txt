@@ -1,0 +1,23 @@
+E-Commerce ETL Pipeline
+
+1. Extract
+   - Read CSV dataset using Pandas
+
+2. Transform
+   - Rename columns
+   - Convert date format
+   - Clean data
+
+3. Load
+   - Load data into PostgreSQL using SQLAlchemy
+
+4. SQL Analysis
+   - Revenue by category
+   - Revenue by city
+   - Customer insights
+
+5. Spark Analysis
+   - Revenue by category
+   - Revenue by city
+   - Payment method analysis
+   - Customer rating analysis
